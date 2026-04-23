@@ -1,0 +1,16 @@
+[ {
+  "id" : 1,
+  "nombre" : "Dia del campesino",
+  "activo" : true,
+  "porcentajeDescuento" : 35.0
+}, {
+  "id" : 2,
+  "nombre" : "Dia del trabajo",
+  "activo" : true,
+  "porcentajeDescuento" : 20.0
+}, {
+  "id" : 3,
+  "nombre" : "Dia del agricultor",
+  "activo" : true,
+  "porcentajeDescuento" : 40.0
+} ]

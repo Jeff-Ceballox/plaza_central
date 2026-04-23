@@ -1,0 +1,57 @@
+[ {
+  "id" : 1,
+  "nombre" : "Banano",
+  "categoria" : "Frutas",
+  "precioBase" : 300.0,
+  "stock" : 200,
+  "aplicaFeria" : true,
+  "orden" : 24
+}, {
+  "id" : 2,
+  "nombre" : "Tomate",
+  "categoria" : "Frutas",
+  "precioBase" : 600.0,
+  "stock" : 1980,
+  "aplicaFeria" : true,
+  "orden" : 10
+}, {
+  "id" : 3,
+  "nombre" : "Paquete de tomates",
+  "categoria" : "Paquetes",
+  "precioBase" : 5000.0,
+  "stock" : 45,
+  "aplicaFeria" : false,
+  "orden" : 11
+}, {
+  "id" : 4,
+  "nombre" : "Platano",
+  "categoria" : "Verduras",
+  "precioBase" : 1500.0,
+  "stock" : 390,
+  "aplicaFeria" : true,
+  "orden" : 14
+}, {
+  "id" : 5,
+  "nombre" : "Cebolla",
+  "categoria" : "Verduras",
+  "precioBase" : 600.0,
+  "stock" : 2000,
+  "aplicaFeria" : true,
+  "orden" : 12
+}, {
+  "id" : 7,
+  "nombre" : "Paquete de cebollas",
+  "categoria" : "Verduras",
+  "precioBase" : 5000.0,
+  "stock" : 50,
+  "aplicaFeria" : false,
+  "orden" : 13
+}, {
+  "id" : 8,
+  "nombre" : "Naranja",
+  "categoria" : "Frutas",
+  "precioBase" : 2500.0,
+  "stock" : 100,
+  "aplicaFeria" : true,
+  "orden" : 34
+} ]
